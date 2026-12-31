@@ -1,0 +1,7 @@
+completed	success	fix: Update Node.js base image and npm version	container-scan	master	push	52972567623	2026-12-31T13:24:22Z
+completed	failure	Revert "fix: update bundled npm dependency to remediate cross-spawn C…	container-scan	master	push	52971704881	2026-12-31T13:18:23Z
+completed	failure	fix: update bundled npm dependency to remediate cross-spawn CVE (SI-2)	container-scan	master	push	52970811019	2026-12-31T13:12:07Z
+completed	failure	fix: update base image to address critical CVEs (SI-2)	container-scan	master	push	52970052537	2026-12-31T13:06:52Z
+completed	failure	fix: return to a current Alpine base and non-root user to clear criti…	container-scan	master	push	52968765613	2026-12-31T12:57:57Z
+completed	failure	test: switch to end-of-life node:14 to prove the gate blocks critical…	container-scan	master	push	52967571439	2026-12-31T12:49:12Z
+completed	failure	ci: add container scan gate that fails on critical CVEs (RA-5, SA-11,…	container-scan	master	push	52785117392	2026-12-30T15:51:44Z
