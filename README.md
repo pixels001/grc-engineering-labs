@@ -9,7 +9,7 @@ My working environment is defined as code, rebuilt the same way every time, and 
 
 ## What I built
 - A dev container (`.devcontainer/`) that gives every Codespace the same toolset: Docker, Terraform, AWS CLI, kubectl, Trivy and kind
-- An install script that pins Trivy 0.69.3 and kind v0.33.0 and refuses to install them if the SHA-256 checksum doesn't match
+- An install script that pins Trivy 0.77.0 and kind v0.33.0 and refuses to install them if the SHA-256 checksum doesn't match
 - A `.gitignore` that keeps Terraform state and variable files out of Git
 
 ## Control mapping
@@ -30,7 +30,7 @@ My working environment is defined as code, rebuilt the same way every time, and 
 | Lab | What it proves | NIST 800-53 |
 |---|---|---|
 | [01 Vulnerability scanning](01-vuln-scanning/) | Image and IaC scanning, SBOMs, and a CI gate that blocks critical CVEs | RA-5, SI-2, SA-11, CM-8, SR-3 |
-| 02 Kubernetes policy | Planned | |
+| [02 Kubernetes policy](02-kubernetes-policy/) | Admission control and continuous audit with OPA Gatekeeper | AC-6, CM-2, CA-7 |
 | 03 IAM least privilege | Planned | |
 | 04 AWS detection | Planned | |
 
